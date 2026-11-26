@@ -1,0 +1,43 @@
+@media screen and (max-width:1280px){
+    .nav{
+        font-size: 16px;
+    }
+    .Apply{
+        padding: 15px 30px;
+    }
+    .mm-text{
+        font-size: 22px;
+    }
+    
+}
+@media screen and (max-width:1024px){
+ 
+     .Apply{
+        padding: 14px 28px;
+    }
+
+    
+}
+@media screen and (max-width:768px){
+      .toggle{
+        display: block;
+    }
+      .Apply{
+        display: none;
+    }
+       .nav{
+        display: none;
+    }
+
+    
+}
+
+@media screen and (max-width:640px){
+    
+
+    
+}
+@media screen and (max-width:375px){
+
+    
+}
