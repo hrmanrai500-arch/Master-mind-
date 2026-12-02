@@ -20,8 +20,9 @@ header {
     background-image: url("./Images/Frame\ 1707481667.png");
     padding-top: 24px;
     color: white;
-    background-repeat: no-repeat;
-    background-position: center;
+    /* background-repeat: no-repeat;
+    background-position: center; */
+    
 }
 
 .mm-text {
@@ -58,7 +59,8 @@ header {
     background-color: white;
     border-radius: 50px;
     font-family: "Inter", sans-serif;
-    cursor: pointer;
+    cursor: pointer;`
+    duration
 }
 
 .Apply:hover {
@@ -192,4 +194,29 @@ header {
     display: flex;
     flex-direction: column;
     gap: 16px;
+}
+.about-content{
+    padding: 80px 0;
+}
+.growth-txt{
+     font-size: 42px;
+    font-weight: 500;
+    line-height: 130%;
+    max-width: 560px;
+    text-align: center;
+    font-family: "Inter", sans-serif;
+}
+.growth-txt1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.growth-text{
+     font-size: 16px;
+    font-weight: 500;
+    line-height: 160%;
+    max-width: 560px;
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    color: #606060;
 }
