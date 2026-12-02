@@ -1,43 +1,181 @@
-@media screen and (max-width:1280px){
-    .nav{
+@media screen and (max-width:1280px) {
+    .nav {
         font-size: 16px;
     }
-    .Apply{
+
+    .Apply {
         padding: 15px 30px;
     }
-    .mm-text{
+
+    .mm-text {
         font-size: 22px;
     }
-    
+
 }
-@media screen and (max-width:1024px){
- 
-     .Apply{
+
+@media screen and (max-width:1024px) {
+
+    .Apply {
         padding: 14px 28px;
     }
 
-    
+    .hero-text {
+        font-size: 55px;
+    }
+
+    .trustedtxt {
+        font-size: 40px;
+        max-width: 800px;
+    }
+
+    .achievements {
+        gap: 22px;
+    }
+
+
 }
-@media screen and (max-width:768px){
-      .toggle{
+
+@media screen and (max-width:768px) {
+    .toggle {
         display: block;
     }
-      .Apply{
+
+    .Apply {
         display: none;
     }
-       .nav{
+
+    .nav {
         display: none;
     }
 
-    
+    .hero-text {
+        font-size: 50px;
+        max-width: 600px;
+    }
+
+    .trustedtxt {
+        font-size: 32px;
+        max-width: 670px;
+    }
+
+    .achievements {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .txt3 {
+        font-size: 48px;
+    }
+    .achievements {
+        gap: 20px;
+    }
+
+
+
 }
 
-@media screen and (max-width:640px){
-    
+@media screen and (max-width:640px) {
+    .hero-text {
+        font-size: 30px;
+        max-width: 400px;
+        line-height: 110%;
 
-    
+    }
+
+    .hero-txt {
+        max-width: 400px;
+        line-height: 120%;
+    }
+
+    .herotxt {
+        font-size: 16px;
+        font-weight: 500;
+        padding: 15px 30px;
+        max-width: 280px;
+    }
+
+    .trustedtxt {
+        font-size: 27px;
+        max-width: 550px;
+    }
+
+    .txt3 {
+        font-size: 44px;
+    }
+
+    .txt2 {
+        font-size: 17px;
+    }
+    .achievements {
+        gap: 18px;
+    }
+
+
+
 }
-@media screen and (max-width:375px){
 
-    
+@media screen and (max-width:425px) {
+    .hero-text {
+        font-size: 30px;
+        max-width: 350px;
+        line-height: 110%;
+
+    }
+
+    .hero-txt {
+        max-width: 350px;
+        line-height: 120%;
+    }
+
+    .herotxt {
+        font-size: 15px;
+        font-weight: 450;
+        padding: 14px 28px;
+        max-width: 265px;
+    }
+
+    .trustedtxt {
+        font-size: 25px;
+        max-width: 550px;
+    }
+     .txt3 {
+        font-size: 40px;
+    }
+    .txt2 {
+        font-size: 16px;
+    }
+    .achievements {
+        gap: 16px;
+    }
+
+
+}
+
+@media screen and (max-width:375px) {
+    .hero-text {
+        font-size: 25px;
+        max-width: 300px;
+        line-height: 110%;
+
+    }
+
+    .hero-txt {
+        max-width: 300px;
+        line-height: 120%;
+    }
+
+    .herotxt {
+        font-size: 14px;
+        font-weight: 450;
+        padding: 13px 26px;
+        max-width: 250px;
+    }
+    .achievements {
+        gap: 14px;
+    }
+    .txt3 {
+        font-size: 36px;
+
+
+}
 }

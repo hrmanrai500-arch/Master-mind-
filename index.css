@@ -18,8 +18,10 @@
 
 header {
     background-image: url("./Images/Frame\ 1707481667.png");
-    padding: 12px 0;
+    padding-top: 24px;
     color: white;
+    background-repeat: no-repeat;
+    background-position: center;
 }
 
 .mm-text {
@@ -56,6 +58,12 @@ header {
     background-color: white;
     border-radius: 50px;
     font-family: "Inter", sans-serif;
+    cursor: pointer;
+}
+
+.Apply:hover {
+    color: #ffffff;
+    background: linear-gradient(90deg, rgba(255, 0, 252, 1) 67%, rgba(250, 2, 79, 1) 92%);
 }
 
 .nav-main {
@@ -95,4 +103,93 @@ header {
     padding: 16px 32px;
     background: #FF00FC;
     background: linear-gradient(90deg, rgba(255, 0, 252, 1) 67%, rgba(250, 2, 79, 1) 92%);
+    max-width: 311px;
+    border-radius: 50px;
+    border: solid 2px #FFFFFF99;
+    cursor: pointer;
+}
+
+.hero-content {
+    padding-top: 143px;
+    padding-bottom: 243px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+}
+
+.trusted-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.trustedtxt {
+    font-size: 42px;
+    font-weight: 500;
+    line-height: 130%;
+    max-width: 852px;
+    text-align: center;
+    font-family: "Inter", sans-serif;
+}
+
+.txt2 {
+    font-size: 20px;
+    line-height: 120%;
+    font-weight: 500;
+    font-family: "Inter", sans-serif;
+}
+
+.txt3 {
+    font-size: 52px;
+    font-weight: 400;
+    line-height: 120%;
+    color: #FF00FC;
+    font-family: "Inter", sans-serif;
+}
+
+.achievements {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+.about-mindset{
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 150%;
+    font-family: "Inter", sans-serif;
+    padding: 10px 20px;
+    background-color: #FFE5F166;
+    max-width: 168px;
+    border-radius: 50px;
+    color: #FF1DA9;
+}
+.about-txt{
+    font-size: 42px;
+    font-weight: 500;
+    line-height: 120%;
+    font-family: "Inter", sans-serif;
+    max-width: 557px;
+}
+.maintext1{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.about-txt2{
+    line-height: 180%;
+    font-weight: 500;
+    max-width: 560px;
+    font-style: medium;
+    font-family: "Inter", sans-serif;
+    padding: 18px 0 34px 0;
+}
+.ticktxt{
+    font-size: 18px;
+    line-height: 150%;
+    font-weight: 500;
+    font-family: "Inter", sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
 }
