@@ -22,7 +22,7 @@ header {
     color: white;
     /* background-repeat: no-repeat;
     background-position: center; */
-    
+
 }
 
 .mm-text {
@@ -59,8 +59,8 @@ header {
     background-color: white;
     border-radius: 50px;
     font-family: "Inter", sans-serif;
-    cursor: pointer;`
-    duration
+    cursor: pointer;
+    ` duration
 }
 
 .Apply:hover {
@@ -155,7 +155,8 @@ header {
     grid-template-columns: repeat(3, 1fr);
     gap: 24px;
 }
-.about-mindset{
+
+.about-mindset {
     font-size: 12px;
     font-weight: 500;
     line-height: 150%;
@@ -166,19 +167,22 @@ header {
     border-radius: 50px;
     color: #FF1DA9;
 }
-.about-txt{
+
+.about-txt {
     font-size: 42px;
     font-weight: 500;
     line-height: 120%;
     font-family: "Inter", sans-serif;
     max-width: 557px;
 }
-.maintext1{
+
+.maintext1 {
     display: flex;
     flex-direction: column;
     gap: 16px;
 }
-.about-txt2{
+
+.about-txt2 {
     line-height: 180%;
     font-weight: 500;
     max-width: 560px;
@@ -186,7 +190,8 @@ header {
     font-family: "Inter", sans-serif;
     padding: 18px 0 34px 0;
 }
-.ticktxt{
+
+.ticktxt {
     font-size: 18px;
     line-height: 150%;
     font-weight: 500;
@@ -195,28 +200,63 @@ header {
     flex-direction: column;
     gap: 16px;
 }
-.about-content{
+
+.about-content {
     padding: 80px 0;
 }
-.growth-txt{
-     font-size: 42px;
+
+.growth-txt {
+    font-size: 42px;
     font-weight: 500;
     line-height: 130%;
     max-width: 560px;
     text-align: center;
     font-family: "Inter", sans-serif;
 }
-.growth-txt1{
+
+.growth-txt1 {
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding: 80px 0 60px 0;
 }
-.growth-text{
-     font-size: 16px;
+
+.growth-text {
+    font-size: 16px;
     font-weight: 500;
     line-height: 160%;
     max-width: 560px;
     text-align: center;
     font-family: "Inter", sans-serif;
     color: #606060;
+}
+
+.growth-pics {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+}
+
+.growth-pic-txt1 {
+    line-height: 150%;
+    font-weight: 500;
+    font-family: "Inter", sans-serif;
+}
+
+.growth-pic-txt2 {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    font-family: "Inter", sans-serif;
+    color: #555555;
+    padding: 8px 0 15px 0;
+}
+
+.growth-pic-txt3 {
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 150%;
+    font-family: "Inter", sans-serif;
+    color: #E0E0E0;
+    padding: 16px 0 36px 0;
 }
