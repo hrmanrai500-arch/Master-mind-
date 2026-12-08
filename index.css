@@ -16,13 +16,19 @@
 
 }
 
-header {
-    background-image: url("./Images/Frame\ 1707481667.png");
-    padding-top: 24px;
-    color: white;
-    /* background-repeat: no-repeat;
-    background-position: center; */
+.header-image{
+  background-image: url("./Images/Frame\ 1707481667.png");
+   object-fit: cover;
+   background-position: center;
+   background-size:cover;
+   object-fit: cover;
+   width: 100%;
+   height: 100vh;
+}
 
+header {
+    padding-top: 24px;
+    /* background-position: center; */
 }
 
 .mm-text {
@@ -121,7 +127,7 @@ li:hover::after {
     font-family: "Poppins", sans-serif;
     font-weight: 300;
     line-height: 130%;
-
+    color: white;
 }
 
 .hero-txt {
