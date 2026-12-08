@@ -11,6 +11,28 @@
         font-size: 22px;
     }
 
+    .about-txt {
+        font-size: 35px;
+        /* max-width: 434px; */
+    }
+
+    .about-txt2 {
+        font-size: 14px;
+        /* max-width: 434px;    */
+    }
+
+    .ticktxt {
+        font-size: 17px;
+    }
+
+    .growth-pic {
+        padding-right: 25px;
+    }
+
+    .growth-main {
+        gap: 25px;
+    }
+
 }
 
 @media screen and (max-width:1024px) {
@@ -31,8 +53,31 @@
     .achievements {
         gap: 22px;
     }
-    
 
+    .about-txt {
+        font-size: 25px;
+        /* max-width: 415px; */
+    }
+
+    .about-txt2 {
+        font-size: 12px;
+        /* max-width: 314px;   */
+        line-height: 140%;
+        padding: 16px 0 30px 0;
+    }
+
+    .ticktxt {
+        font-size: 15px;
+        gap: 14px;
+    }
+
+    .growth-main {
+        grid-template-columns: 1fr;
+    }
+
+    .growth-pic {
+        padding-right: 35px;
+    }
 
 }
 
@@ -67,8 +112,20 @@
     .txt3 {
         font-size: 48px;
     }
+
     .achievements {
         gap: 20px;
+    }
+
+    .about-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .description {
+        display: flex;
+        flex-direction: column;
+        align-self: flex-start;
     }
 
 
@@ -107,8 +164,13 @@
     .txt2 {
         font-size: 17px;
     }
+
     .achievements {
         gap: 18px;
+    }
+
+    .about-content {
+        grid-template-columns: repeat(1, 1fr);
     }
 
 
@@ -139,15 +201,29 @@
         font-size: 25px;
         max-width: 550px;
     }
-     .txt3 {
+
+    .txt3 {
         font-size: 40px;
     }
+
     .txt2 {
         font-size: 16px;
     }
+
     .achievements {
         gap: 16px;
     }
+
+    .growthsec1 {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        padding: 10px;
+    }
+    .growth-pic{
+        padding: 0;
+    }
+
 
 
 }
@@ -171,12 +247,12 @@
         padding: 13px 26px;
         max-width: 250px;
     }
+
     .achievements {
         gap: 14px;
     }
+
     .txt3 {
         font-size: 36px;
-
-
-}
+    }
 }

@@ -45,10 +45,44 @@ header {
 .nav {
     color: #BBBBBB;
     gap: 38px;
-    align-items: center;
     font-size: 18px;
     font-family: "Inter", sans-serif;
+    
 }
+
+ul {
+    list-style: none;
+}
+
+.nav li {
+    position: relative;
+    cursor: pointer;
+}
+
+.nav li::after {
+    position: absolute;
+    content: "";
+    width: 0;
+    background-color: #ffffff;
+    height: 1px;
+    bottom: -5px;
+    left: 0;
+    transition: width 0.3s ease;
+    
+}
+
+li:hover::after {
+    width: 100%;
+    
+}
+.nav li:hover{
+     background: linear-gradient(90deg, #ff6b08, #cf23cf);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
 
 .Apply {
     color: white;
@@ -60,12 +94,13 @@ header {
     border-radius: 50px;
     font-family: "Inter", sans-serif;
     cursor: pointer;
-    ` duration
 }
 
 .Apply:hover {
-    color: #ffffff;
+    
+    
     background: linear-gradient(90deg, rgba(255, 0, 252, 1) 67%, rgba(250, 2, 79, 1) 92%);
+    
 }
 
 .nav-main {
@@ -86,6 +121,7 @@ header {
     font-family: "Poppins", sans-serif;
     font-weight: 300;
     line-height: 130%;
+
 }
 
 .hero-txt {
@@ -109,6 +145,10 @@ header {
     border-radius: 50px;
     border: solid 2px #FFFFFF99;
     cursor: pointer;
+}
+
+.herotext {
+    padding-top: 18px;
 }
 
 .hero-content {
@@ -135,6 +175,13 @@ header {
     font-family: "Inter", sans-serif;
 }
 
+.trusted-content {
+    display: flex;
+    gap: 60px;
+    flex-direction: column;
+    padding: 120px 0 80px 0;
+}
+
 .txt2 {
     font-size: 20px;
     line-height: 120%;
@@ -142,11 +189,18 @@ header {
     font-family: "Inter", sans-serif;
 }
 
+.color {
+    color: #121212;
+}
+
+.pink {
+    color: #FF00FC;
+}
+
 .txt3 {
     font-size: 52px;
     font-weight: 400;
     line-height: 120%;
-    color: #FF00FC;
     font-family: "Inter", sans-serif;
 }
 
@@ -154,6 +208,7 @@ header {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 24px;
+    text-align: center;
 }
 
 .about-mindset {
@@ -166,6 +221,7 @@ header {
     max-width: 168px;
     border-radius: 50px;
     color: #FF1DA9;
+    cursor: pointer;
 }
 
 .about-txt {
@@ -173,7 +229,7 @@ header {
     font-weight: 500;
     line-height: 120%;
     font-family: "Inter", sans-serif;
-    max-width: 557px;
+    /* max-width: 557px; */
 }
 
 .maintext1 {
@@ -191,6 +247,10 @@ header {
     padding: 18px 0 34px 0;
 }
 
+.grey {
+    color: #606060;
+}
+
 .ticktxt {
     font-size: 18px;
     line-height: 150%;
@@ -201,8 +261,14 @@ header {
     gap: 16px;
 }
 
+.tickimg {
+    padding-right: 10px;
+}
+
 .about-content {
     padding: 80px 0;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 90px;
 }
 
 .growth-txt {
@@ -212,12 +278,15 @@ header {
     max-width: 560px;
     text-align: center;
     font-family: "Inter", sans-serif;
+    padding-top: 11.5px;
 }
 
 .growth-txt1 {
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding: 80px 0 60px 0;
+    gap: 34px;
     padding: 80px 0 60px 0;
 }
 
@@ -229,13 +298,9 @@ header {
     text-align: center;
     font-family: "Inter", sans-serif;
     color: #606060;
+    padding-bottom: 11.5px;
 }
 
-.growth-pics {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 32px;
-}
 
 .growth-pic-txt1 {
     line-height: 150%;
@@ -259,4 +324,78 @@ header {
     font-family: "Inter", sans-serif;
     color: #E0E0E0;
     padding: 16px 0 36px 0;
+}
+
+.grid {
+    display: grid;
+}
+
+.growth-main {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+    padding-bottom: 120px;
+}
+
+.growthsec1 {
+    border: 1px solid #EEEEEE;
+    border-radius: 26px;
+    padding: 10px 32px 10px 10px;
+    cursor: pointer;
+}
+.growthsec1:hover {
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+      transition: all 0.5s ease;
+}
+
+.growth-pic {
+    padding-right: 32px;
+    max-width: 210px;
+    width: 100%;
+}
+
+.imagess {
+    width: 100%;
+    max-width: 615px;
+}
+
+.description {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 560px;
+}
+
+.changes-content{
+    text-align: center;
+}
+
+.changes-heading{
+    font-size: 42px;
+    font-weight: 500;
+    line-height: 120%;
+    font-family: "Inter", sans-serif;
+    max-width: 411px;
+    margin: 0  auto;
+}
+
+.changes-text{
+    font-weight: 500;
+    color: #606060;
+    line-height: 180%;
+    padding-top: 18px;
+    font-family: "Inter", sans-serif;
+}
+
+.changes-image img{
+    width: 100%;
+    max-width: 630px;
+}
+
+.changes-main{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin: 60px 0 80px 0;
+    border: 1px solid #EEEEEE;
+    border-radius: 36px;
+    padding: 20px;
 }
