@@ -100,7 +100,7 @@
     }
 
     .changes-description {
-        padding: 8px 45px;
+        padding: 8px 20px;
     }
 
     .tick2-txt {
@@ -274,7 +274,7 @@
     }
 
     .changes-image img {
-        max-width: 240px;
+        /* max-width: 240px;  */
     }
 
 
