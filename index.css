@@ -555,6 +555,9 @@ li:hover::after {
     display: flex;
     flex-direction: column;
     position: relative;
+    box-shadow: 0px 4px 32px 0px #0000000A;
+    border: 1px solid #FFFFFF;
+    border-radius: 24px;
 
 }
 
@@ -630,24 +633,121 @@ li:hover::after {
     line-height: 150%;
     font-family: "Inter", sans-serif;
 }
-.resons-txt{
+
+.resons-txt {
     display: flex;
     flex-direction: column;
     gap: 8px;
     max-width: 266px;
 }
-.relative{
+
+.relative {
     position: relative;
 }
-.logo1{
-    
-}
-.resons-description{
+
+.logo1 {}
+
+.resons-description {
     display: flex;
     flex-direction: column;
     gap: 52px;
     padding: 20px 32px 20px 20px;
 }
-.first{
+
+.first {
     display: flex;
+}
+
+.founder-text h1 {
+    font-weight: 500;
+    font-size: 42px;
+    line-height: 120%;
+    font-family: "Inter", sans-serif;
+}
+
+.founder-text p {
+    font-weight: 500;
+    line-height: 160%;
+    font-family: "Inter", sans-serif;
+    color: #606060;
+    max-width: 464px;
+}
+
+.founder-text {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.founder-main {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+}
+
+.founder-button{
+    font-size: 18px;
+    padding: 16px 32px;
+    font-weight: 600;
+    background: none;
+    border: 2px solid #EEEEEECC;
+    border-radius: 50px;
+    max-width: 258px;
+    letter-spacing: 0%;
+    font-family: "Inter", sans-serif;
+}
+
+.founder-txt{
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+
+}
+.qna h2{
+    font-size: 16px;
+    line-height: 150%;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+}
+
+.qna p{
+    font-size: 14px;
+    font-family: "Inter", sans-serif;
+    color: #555555;
+    line-height: 150%;
+}
+.qna{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    
+}
+.Q1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 90px;
+    padding: 0 18px;
+    padding: 10px 0;
+}
+.border{
+    border: 1px solid #5555553D;
+}
+.Q1-main{
+    padding: 0 18px 26px 18px;
+}
+.Q2{
+    padding: 26px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Q2 p{
+     font-size: 14px;
+    font-family: "Inter", sans-serif;
+    color: #555555;
+    line-height: 150%;
+    padding: 10px 0;
+    display: flex ;
 }
