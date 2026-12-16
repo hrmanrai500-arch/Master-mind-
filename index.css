@@ -643,9 +643,7 @@ li:hover::after {
 
 .relative {
     position: relative;
-}
-
-.logo1 {}
+}   
 
 .resons-description {
     display: flex;
@@ -796,27 +794,29 @@ li:hover::after {
 }
 
 .Q4-main {
-padding-top: 26px ;
+    padding-top: 26px;
     position: relative;
     display: flex;
     align-items: center;
 }
 
-.contact-main{
+.contact-main {
     background-color: #1B000D;
-   display: grid;
-   grid-template-columns: repeat(2,1fr);
-   gap: 44px;
-   border-radius: 32px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* gap: 44px; */
+    border-radius: 32px;
+    position: relative;
+    overflow: hidden;
 }
 
-.contact-text{
+.contact-text {
     display: flex;
     flex-direction: column;
     gap: 12px;
 }
 
-.contact-text h1{
+.contact-text h1 {
     color: #FF00FC;
     font-weight: 300;
     font-size: 48px;
@@ -825,7 +825,7 @@ padding-top: 26px ;
     max-width: 484px;
 }
 
-.contact-text p{
+.contact-text p {
     color: #FFFFFFCC;
     line-height: 160%;
     font-weight: 500;
@@ -833,15 +833,17 @@ padding-top: 26px ;
     max-width: 457px;
 }
 
-.email{
+.email {
     background: none;
     border: none;
     padding: 22px 0 22px 24px;
     font-size: 18px;
     font-family: "Inter", sans-serif;
     outline: none;
+    max-width: 248px;
 }
-.subscribe{
+
+.subscribe {
     background-color: #FFFFFF;
     padding: 16px 32px;
     border-radius: 50px;
@@ -851,7 +853,7 @@ padding-top: 26px ;
     font-family: "Inter", sans-serif;
 }
 
-.contact-mail{
+.contact-mail {
     display: flex;
     justify-content: space-between;
     max-width: 469px;
@@ -859,15 +861,63 @@ padding-top: 26px ;
     filter: blur(32);
     border-radius: 62px;
 }
-.contact-descriptin{
+
+.contact-descriptin {
     padding: 80px 0 80px 80px;
     display: flex;
     flex-direction: column;
     gap: 36px;
 }
-.subs{
+
+.subs {
     padding: 6px;
 }
-.right-image{
+
+.right-image {
     filter: blur(10);
+    position: absolute;
+    top: 34px;
+    right: -114px;
+    max-width: 704px;
+    width: 100%;
+}
+
+.bottom-section {
+    padding: 80px 0;
+}
+
+.footer-images {
+    display: flex;
+    gap: 24px;
+}
+
+.footer-bar {
+    display: flex;
+    gap: 36px;
+    font-family: "Inter", sans-serif;
+    color: #555555;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-text {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "Inter", sans-serif;
+    color: #9C9C9C;
+    font-weight: 400;
+    font-size: 14px;
+}
+.footer-main{
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    padding: 40px 0;
 }
